@@ -1,0 +1,59 @@
+Id,Name,Shape Library,Page ID,Contained By,Group,Line Source,Line Destination,Source Arrow,Destination Arrow,Status,Text Area 1,Text Area 2,Comments,SpreadsheetColumnParentKey,SpreadsheetRowParentKey
+1,Document,,,,,,,,,Draft,Blank diagram,,,,
+2,Page,,,,,,,,,,Page 1,,,,
+3,Rectangle container,Flowchart Shapes/Containers,2,,,,,,,,Ticket Booking State Diagram,,,,
+4,Process,Flowchart Shapes/Containers,2,3,,,,,,,Старт,,,COLUMN,ROW
+5,Process,Flowchart Shapes/Containers,2,3,,,,,,,Создана,,,COLUMN,ROW
+6,Decision,Flowchart Shapes/Containers,2,3,,,,,,,Ожидает оплаты,,,COLUMN,ROW
+7,Process,Flowchart Shapes/Containers,2,3,,,,,,,Оплачена,,,COLUMN,ROW
+8,Process,Flowchart Shapes/Containers,2,3,,,,,,,Отменена (конечное),,,COLUMN,ROW
+9,Process,Flowchart Shapes/Containers,2,3,,,,,,,Подтверждена,,,COLUMN,ROW
+10,Rectangle container,Flowchart Shapes/Containers,2,,,,,,,,Hotel Room Booking State Diagram,,,,
+11,Process,Flowchart Shapes/Containers,2,10,,,,,,,Старт,,,COLUMN,ROW
+12,Decision,Flowchart Shapes/Containers,2,10,,,,,,,Ожидание,,,COLUMN,ROW
+13,Decision,Flowchart Shapes/Containers,2,10,,,,,,,Выбор номера,,,COLUMN,ROW
+14,Process,Flowchart Shapes/Containers,2,10,,,,,,,Отменено,,,COLUMN,ROW
+15,Decision,Flowchart Shapes/Containers,2,10,,,,,,,Подтверждено,,,COLUMN,ROW
+16,Process,Flowchart Shapes/Containers,2,10,,,,,,,Оплачено,,,COLUMN,ROW
+17,Process,Flowchart Shapes/Containers,2,10,,,,,,,Финал: Завершено,,,COLUMN,ROW
+18,Process,Flowchart Shapes/Containers,2,10,,,,,,,Финал: Отменено,,,COLUMN,ROW
+19,Rectangle container,Flowchart Shapes/Containers,2,,,,,,,,Online Course Management Use Case Diagram,,,,
+20,Decision,Flowchart Shapes/Containers,2,19,,,,,,,Актор: Студент,,,COLUMN,ROW
+21,Decision,Flowchart Shapes/Containers,2,19,,,,,,,Актор: Преподаватель,,,COLUMN,ROW
+22,Decision,Flowchart Shapes/Containers,2,19,,,,,,,Актор: Администратор,,,COLUMN,ROW
+23,Process,Flowchart Shapes/Containers,2,19,,,,,,,Вариант использования: Регистрация и авторизация,,,COLUMN,ROW
+24,Process,Flowchart Shapes/Containers,2,19,,,,,,,Вариант использования: Просмотр курсов,,,COLUMN,ROW
+25,Process,Flowchart Shapes/Containers,2,19,,,,,,,Вариант использования: Запись на курс,,,COLUMN,ROW
+26,Process,Flowchart Shapes/Containers,2,19,,,,,,,Вариант использования: Прохождение тестов,,,COLUMN,ROW
+27,Process,Flowchart Shapes/Containers,2,19,,,,,,,Вариант использования: Создание и редактирование курсов,,,COLUMN,ROW
+28,Process,Flowchart Shapes/Containers,2,19,,,,,,,Вариант использования: Модерация отзывов,,,COLUMN,ROW
+29,Process,Flowchart Shapes/Containers,2,19,,,,,,,Вариант использования: Управление учетными записями,,,COLUMN,ROW
+30,Process,Flowchart Shapes/Containers,2,19,,,,,,,Вариант использования: Просмотр аналитики,,,COLUMN,ROW
+31,Line,,2,,,4,5,None,Arrow,,,,,,
+32,Line,,2,,,5,6,None,Arrow,,,,,,
+33,Line,,2,,,6,7,None,Arrow,,,,,,
+34,Line,,2,,,6,8,None,Arrow,,,,,,
+35,Line,,2,,,7,9,None,Arrow,,,,,,
+36,Line,,2,,,11,12,None,Arrow,,,,,,
+37,Line,,2,,,12,13,None,Arrow,,выбор номера,,,,
+38,Line,,2,,,12,14,None,Arrow,,отмена,,,,
+39,Line,,2,,,13,15,None,Arrow,,подтверждение бронирования,,,,
+40,Line,,2,,,13,14,None,Arrow,,отмена,,,,
+41,Line,,2,,,15,16,None,Arrow,,оплата,,,,
+42,Line,,2,,,15,14,None,Arrow,,отмена,,,,
+43,Line,,2,,,16,17,None,Arrow,,бронирование завершено,,,,
+44,Line,,2,,,14,18,None,Arrow,,,,,,
+45,Line,,2,,,20,23,None,Arrow,,,,,,
+46,Line,,2,,,20,24,None,Arrow,,,,,,
+47,Line,,2,,,20,25,None,Arrow,,,,,,
+48,Line,,2,,,20,26,None,Arrow,,,,,,
+49,Line,,2,,,21,27,None,Arrow,,,,,,
+50,Line,,2,,,21,28,None,Arrow,,,,,,
+51,Line,,2,,,21,20,None,Arrow,,обобщение,,,,
+52,Line,,2,,,22,29,None,Arrow,,,,,,
+53,Line,,2,,,22,30,None,Arrow,,,,,,
+54,Line,,2,,,22,20,None,Arrow,,обобщение,,,,
+55,Line,,2,,,25,23,None,Arrow,,,,,,
+56,Line,,2,,,26,25,None,Arrow,,,,,,
+57,Line,,2,,,28,24,None,Arrow,,,,,,
+58,Line,,2,,,27,24,None,Arrow,,,,,,
